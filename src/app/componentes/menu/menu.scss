@@ -1,0 +1,39 @@
+//estilos de raiz pa que no se me olvide 
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 25px;
+  gap: 25px;
+  font-size: 14px;
+}
+
+button {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: none;
+  border: 2px solid transparent;
+  filter: brightness(0.8);
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  filter: brightness(1);
+}
+
+.activo {
+  border: 2px solid #36e622;
+}
+
+button  {
+  color: white;
+}
+
+button img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  border-radius: 50%;
+}

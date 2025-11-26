@@ -1,0 +1,10 @@
+<h2>{{titulo}}</h2>
+<ul>
+@for (option of opciones; track option; let i = $index) {
+  <li 
+    (click)="seleccionar(i)"
+    [class.selected]="i === seleccionado">
+    {{ option }}
+  </li>
+}
+</ul>

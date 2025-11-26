@@ -1,0 +1,37 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+h2 {
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 0;
+}
+
+li {
+  list-style: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #1f1f1f;
+}
+
+.selected {
+  background: #22e629;
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+}

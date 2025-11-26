@@ -1,0 +1,8 @@
+<div>
+  <button>
+    <img src="imagenes/user.webp" alt="Logo" />
+  </button>
+  <button (click)="modoInicio()" [class.activo]="actual === 1">Inicio</button>
+  <button (click)="modoUsuario()" [class.activo]="actual === 2">Usuario</button>
+  <button (click)="modoAjustes()" [class.activo]="actual === 3">Ajustes</button>
+</div>
